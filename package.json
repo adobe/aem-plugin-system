@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/chicharr/aem-lib-plugin-system#readme",
   "devDependencies": {
-    "@babel/core": "7.29.17",
+    "@babel/core": "7.29.19",
     "@babel/eslint-parser": "7.29.17",
     "@esm-bundle/chai": "4.3.4-fix.0",
     "@web/test-runner": "0.20.2",
